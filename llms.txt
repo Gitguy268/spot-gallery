@@ -1,0 +1,14 @@
+# Spot gallery
+
+> Every picture of Spot, a black labrador with a red collar, from Gitguy268's repositories: 15 real photos, 28 AI portraits, 7 pieces of art and logos, 23 screenshots of his games and apps, 10 animations and a 3D model. All media is licensed CC BY-SA 4.0 (credit Lucas Van De Weerd, link https://gitguy268.github.io/spot-gallery/). The site code is MIT. One static index.html, no build step.
+
+- data.js lists every item: id, kind (photo, ai, art, screenshot, animation, model), title, alt text, size and the repository it came from.
+- Files: media/img/<id>.webp (full size), media/thumb/<id>.webp, media/anim/<id>.webp|gif, media/3d/<id>.glb.
+- Pictures marked "ai": true were made with AI image tools from photos of the real dog.
+
+## Links
+- [Open the gallery](https://gitguy268.github.io/spot-gallery/)
+- [Source](https://github.com/Gitguy268/spot-gallery)
+- [Licence for the media (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/)
+- [Spot moodboard](https://github.com/Gitguy268/spot-moodboard)
+- [Spot-light HD, the game](https://github.com/Gitguy268/spot-light-hd)

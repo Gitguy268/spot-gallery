@@ -1,0 +1,38 @@
+Spot gallery
+Copyright (c) 2026 Lucas Van De Weerd
+
+This repository has two licences.
+
+1. Pictures, animations and 3D models: CC BY-SA 4.0
+   Everything in media/ and docs/, and the screenshots and portraits of Spot
+   that data.js describes, is licensed under the Creative Commons
+   Attribution-ShareAlike 4.0 International licence. See LICENSE-MEDIA or
+   https://creativecommons.org/licenses/by-sa/4.0/
+
+   Credit it as: "<title>" by Lucas Van De Weerd,
+   https://gitguy268.github.io/spot-gallery/, CC BY-SA 4.0
+
+   Pictures marked AI in data.js ("ai": true) were made with AI image tools
+   from photos of the real dog. In some countries AI-generated images may not
+   be protected by copyright. The licence applies to the extent copyright
+   exists.
+
+2. Code: MIT
+   index.html, data.js, scripts/, tests/, .github/ and the other text files
+   are licensed under the MIT licence. See LICENSE.
+
+Where the media comes from
+   Every file was copied from one of the author's own public repositories on
+   GitHub (Gitguy268): spot-moodboard, spot-light, spot-light-hd,
+   spot-screensaver, spot-fetch, spot-snake, spot-cli, edu-code-camp and
+   BlackLabSpotsShop. data.js lists the exact source of every file. The
+   screenshots and animations show the author's own MIT-licensed apps.
+
+Privacy
+   Every file was stripped of all metadata (EXIF, GPS, XMP, IPTC, ICC, C2PA).
+   Only the author and licence were written back as XMP. Engraved collar tags
+   are pixelated so no name or number can be read.
+
+Third-party code used to build the media, not shipped on the page
+   three.js (MIT), used by scripts/render-glb.mjs to render the 3D poster.
+   Playwright (Apache-2.0), used by the tests and scripts.

@@ -1,0 +1,21 @@
+{
+  "name": "spot-gallery",
+  "version": "1.0.0",
+  "description": "Every picture, animation and 3D scan of Spot the black lab from Gitguy268's repositories, in one gallery, licensed CC BY-SA 4.0.",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node tests/smoke.mjs",
+    "media": "node scripts/prepare-media.mjs",
+    "metadata": "node tests/metadata.mjs",
+    "capture": "node scripts/capture.mjs"
+  },
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "playwright": "1.65.2",
+    "three": "0.187.0"
+  },
+  "private": "true"
+}

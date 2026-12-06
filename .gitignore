@@ -1,0 +1,5 @@
+.cache/
+node_modules/
+._*
+.DS_Store
+scripts/*.local.json

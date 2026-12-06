@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="31" viewBox="0 0 88 31" role="img" aria-label="CC BY-SA 4.0">
+  <rect width="88" height="31" rx="4" fill="#1b1a19"/>
+  <rect x="1.5" y="1.5" width="31" height="28" rx="3" fill="#f6f3ee"/>
+  <text x="17" y="21" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="800" fill="#1b1a19">cc</text>
+  <text x="60" y="14" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">BY-SA</text>
+  <text x="60" y="25" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="9" fill="#c9c4bd">4.0</text>
+</svg>
