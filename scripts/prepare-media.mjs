@@ -118,7 +118,7 @@ const items = [
   { id: "anim-camp", kind: "animation", title: "edu-code-camp in motion", alt: "Animation: a lesson in edu-code-camp, with Spot as the tutor", from: ["edu-code-camp:docs/images/demo.gif"], project: "edu-code-camp" },
 
   // 3D
-  { id: "scan-blanket", kind: "model", title: "3D model: Spot in a blanket", alt: "A 3D model of Spot sitting with a bone-print blanket over his back", from: ["spot-screensaver:assets/spot-blanket.glb", "BlackLabSpotsShop:public/models/spot-model-2.glb"], project: "spot-screensaver" },
+  { id: "scan-blanket", kind: "model", title: "3D model: Spot in a blanket", alt: "A 3D model of Spot sitting with a bone-print blanket over his back", from: ["spot-screensaver:assets/spot-blanket.glb", "BlackLabSpotsShop:public/models/spot-model-2.glb"], project: "spot-screensaver", ai: true },
 ];
 
 const sh = (cmd, args, opts = {}) => execFileSync(cmd, args, { encoding: "utf8", maxBuffer: 256 << 20, ...opts });

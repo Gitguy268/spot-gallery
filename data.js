@@ -1389,6 +1389,7 @@ window.SPOT_MEDIA = [
    }
   ],
   "project": "spot-screensaver",
+  "ai": true,
   "model": "media/3d/scan-blanket.glb",
   "w": 1250,
   "h": 1436,
