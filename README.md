@@ -101,7 +101,7 @@ It needs Node 22, ImageMagick 7, `cwebp`, `exiftool` and the GitHub CLI.
 
 ## Run it locally
 
-Download the repository and double-click `index.html`. It runs from your disk, no server needed. `start.command` serves it on http://localhost:5214 if your browser blocks `file://` pages.
+Download the repository, or `spot-gallery-web.zip` from the [latest release](https://github.com/Gitguy268/spot-gallery/releases/tag/latest), and double-click `index.html`. It runs from your disk, no server needed. `start.command` serves it on http://localhost:5214 if your browser blocks `file://` pages.
 
 To change it and run the checks:
 
