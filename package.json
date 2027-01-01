@@ -14,7 +14,7 @@
   "license": "MIT",
   "type": "module",
   "devDependencies": {
-    "playwright": "1.65.2",
+    "playwright": "1.66.1",
     "three": "0.187.0"
   },
   "private": "true"
